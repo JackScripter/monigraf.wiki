@@ -1,6 +1,6 @@
 # Influxdb Reference
 This part will be useful if you want to create dashboard.
-* [network](https://github.com/JackScripter/monigraf/wiki/_new#network)
+* [network](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#network)
 ## network
 #### Tag table
 | Key		| Values		| Description				|
