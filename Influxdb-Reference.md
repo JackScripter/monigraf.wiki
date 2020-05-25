@@ -8,6 +8,7 @@ This part will be useful if you want to create dashboard.
 * [apcups](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#apcups)
 * [apcups_info](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#apcups_info)
 * [unbound](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#unbound)
+* [certificates_expiration](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#certificates_expiration)
 ## network
 #### Tag table
 | Key		| Values		| Description				|
@@ -179,3 +180,17 @@ This measurement is created or updated when you run `/opt/monigraf/apcups refres
 | total_queries				| integer	| Total queries for all threads												|
 | total_recursion_time		| float		| Average recursion time for all threads									|
 | total_tcpusage			| float		| Total TCP buffers for all threads											|
+
+## certificates_expiration
+#### Tag table
+| Key		| Values	| Description				|
+|:-------------:|:-------------:| ------------------------------------- |
+| host		| _hostname_	| Server hostname			|
+| domain	| *domain* | Domain name	                        |
+
+#### Field table
+| Field		| Type	    | Description				|
+|:-------------:|:---------:| ----------------------------------------- |
+| expiration_time | string | Certificate expiration date.		|
+| status | int | Certificate status. 0 = OK, 1 = WARNING, 2 = CRITICAL	|
+| expire_in | string | Number of days before expiration.		|
