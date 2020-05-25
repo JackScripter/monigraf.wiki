@@ -1,6 +1,14 @@
 # Influxdb Reference
 This part will be useful if you want to create dashboard.
 * [network](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#network)
+* [network_info](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#network_info)
+* [smart](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#smart)
+* [smart_info](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#smart_info)
+* [system](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#system)
+* [system_info](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#system_info)
+* [apcups](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#apcups)
+* [apcups_info](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#apcups_info)
+* [unbound](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#unbound)
 ## network
 #### Tag table
 | Key		| Values		| Description				|
