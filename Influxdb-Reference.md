@@ -1,4 +1,3 @@
-# Influxdb Reference
 This part will be useful if you want to create dashboard.
 * [network](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#network)
 * [network_info](https://github.com/JackScripter/monigraf/wiki/Influxdb-Reference#network_info)
