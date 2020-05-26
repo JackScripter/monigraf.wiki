@@ -13,7 +13,7 @@ Monitor connected APC UPS. Collected data:
 - Timeleft
 
 # smart
-Monitor S.M.A.R.T of HDD and SSD.\
+Monitor S.M.A.R.T of HDD and SSD.
 - Terabytes Written (TBW)
 - Temp
 - Health
